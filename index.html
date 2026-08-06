@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Gunagi — AI/ML Engineer & Software Developer</title>
+<meta name="description" content="Portfolio of Abhishek Gunagi. AI/ML and software fresher who traces bugs to root cause. Projects in ML, data engineering and full-stack development.">
+<link rel="icon" href="assets/icon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+<header class="site-header" id="siteHeader">
+  <a href="#top" class="brand">AG<span class="brand-dot">.</span></a>
+  <nav class="nav" id="mainNav">
+    <a href="#about" class="nav-link">about</a>
+    <a href="#work" class="nav-link">work</a>
+    <a href="#research" class="nav-link">research</a>
+    <a href="#skills" class="nav-link">skills</a>
+    <a href="#contact" class="nav-link">contact</a>
+  </nav>
+  <div class="header-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <span class="icon-moon">🌙</span>
+      <span class="icon-sun">☀️</span>
+    </button>
+    <a href="assets/Abhishek_Gunagi_Resume.pdf" download class="btn btn-ghost nav-resume">resume ↓</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+<section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="eyebrow reveal">status: open to work</p>
+      <h1 class="hero-title reveal">
+        Abhishek Gunagi
+      </h1>
+      <p class="hero-role reveal">AI/ML Engineer &amp; Data Engineer</p>
+      <p class="hero-desc reveal">
+        I build machine learning models, data pipelines, and full-stack systems, then take
+        them apart to find out why they broke. Root-cause debugging isn't a side skill for
+        me, it's the work I enjoy most.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn btn-primary">see the work</a>
+        <a href="#contact" class="btn btn-outline">get in touch</a>
+      </div>
+    </div>
+
+    <div class="statusline reveal" role="group" aria-label="quick facts">
+      <div class="status-item">
+        <span class="status-key">based</span>
+        <span class="status-val">Bengaluru, IN</span>
+      </div>
+      <div class="status-item">
+        <span class="status-key">focus</span>
+        <span class="status-val">AI/ML &amp; Data Engineering</span>
+      </div>
+      <div class="status-item">
+        <span class="status-key">education</span>
+        <span class="status-val">B.E., AIML — Alva's Institute of Engineering and Technology</span>
+      </div>
+      <div class="status-item">
+        <span class="status-key">published</span>
+        <span class="status-val">1 paper, SSRN</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="section-head reveal">
+      <span class="section-tag">01 / about</span>
+      <h2>What I'm about</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text reveal">
+        I finished my B.E. in Artificial Intelligence &amp; Machine Learning in 2025. Since then
+        I've worked across the stack model evaluation and customer insight pipelines during
+        an AI/ML internship at Rooman Technologies, data pipelines moving through Kafka and
+        Airflow, and full applications built end to end in MEAN.
+      </p>
+      <p class="about-text reveal">
+        What ties it together is debugging. Every project below started working, then
+        broke, and the part I actually enjoyed was tracing why whether that meant a
+        model underperforming, a pipeline silently dropping data, or an API rejecting
+        every request. I'd rather ship something smaller that I can defend line by line
+        than something impressive I can't explain in an interview.
+      </p>
+      <div class="about-photo reveal">
+        <img src="assets/me.jpg" alt="Photo of Abhishek Gunagi" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / CASE FILES -->
+  <section class="section work" id="work">
+    <div class="section-head reveal">
+      <span class="section-tag">02 / work</span>
+      <h2>Projects</h2>
+      <p class="section-sub">Three projects, broken down the way I actually built them: what I shipped, what broke, and how I traced it back and fixed it.</p>
+    </div>
+
+    <div class="cases">
+
+      <!-- CASE 1 -->
+      <article class="case reveal">
+        <div class="case-head">
+          <span class="case-num">PROJECT-01</span>
+          <h3 class="case-title">Customer Churn Prediction</h3>
+          <div class="case-tags">
+            <span class="tag tag-ml">ml</span>
+            <span class="tag">python</span>
+          </div>
+          <div class="repo-stats" data-repo="AbhishekGunagi/Customer-Churn-Prediction">
+            <!-- <span class="stat-stars">⭐ —</span> -->
+            <span class="stat-updated">updated —</span>
+          </div>
+        </div>
+        <p class="case-summary">
+          An end-to-end churn pipeline comparing Logistic Regression, Random Forest and
+          Gradient Boosting, with EDA and a static HTML results dashboard.
+        </p>
+        <dl class="case-log">
+          <div class="log-row">
+            <dt>models</dt>
+            <dd>Built and compared three classification models — Logistic Regression, Random Forest, and Gradient Boosting — on 5,000 telecom customer accounts.</dd>
+          </div>
+          <div class="log-row">
+            <dt>imbalance</dt>
+            <dd>Handled a 38% class imbalance with balanced class weights, and evaluated on precision, recall, and F1-score instead of accuracy alone.</dd>
+          </div>
+          <div class="log-row">
+            <dt>result</dt>
+            <dd>Best model reached 0.80 ROC-AUC on the held-out test set.</dd>
+          </div>
+          <div class="log-row">
+            <dt>insight</dt>
+            <dd>Feature importance analysis surfaced the key churn drivers — contract type, tenure, and monthly charges — feeding a dashboard of at-risk segments.</dd>
+          </div>
+          <div class="log-row">
+            <dt>fix</dt>
+            <dd>Hardcoded absolute file paths broke the pipeline off my machine; replaced them with relative, config-driven paths so it runs clean on any fresh clone.</dd>
+          </div>
+        </dl>
+        <a class="case-link" href="https://github.com/AbhishekGunagi/Customer-Churn-Prediction" target="_blank" rel="noopener">
+          view repository →
+        </a>
+      </article>
+
+      <!-- CASE 2 -->
+      <article class="case reveal">
+        <div class="case-head">
+          <span class="case-num">PROJECT-02</span>
+          <h3 class="case-title">Real-Time Sales Analytics Pipeline</h3>
+          <div class="case-tags">
+            <span class="tag tag-data">data eng</span>
+            <span class="tag">docker</span>
+          </div>
+          <div class="repo-stats" data-repo="AbhishekGunagi/Real-Time-Sales-Analytics-Pipeline">
+            <!-- <span class="stat-stars">⭐ —</span> -->
+            <span class="stat-updated">updated —</span>
+          </div>
+        </div>
+        <p class="case-summary">
+          A containerized streaming stack: Kafka, Airflow, PostgreSQL and dbt feeding a
+          live Streamlit dashboard.
+        </p>
+        <dl class="case-log">
+          <div class="log-row">
+            <dt>simulate</dt>
+            <dd>Simulated live order flow at up to 100 orders/minute, streamed through Kafka into PostgreSQL to mimic a real e-commerce pipeline.</dd>
+          </div>
+          <div class="log-row">
+            <dt>automate</dt>
+            <dd>Automated data cleanup and refresh on a 15-minute schedule with Airflow and dbt, removing the need for manual table updates.</dd>
+          </div>
+          <div class="log-row">
+            <dt>dashboard</dt>
+            <dd>Built a live Streamlit dashboard on the cleaned data to track revenue and best-selling products, cutting time-to-insight from hours to minutes.</dd>
+          </div>
+          <div class="log-row">
+            <dt>issue</dt>
+            <dd>Containers were getting killed under WSL2, and the Kafka consumer loop would silently stop processing.</dd>
+          </div>
+          <div class="log-row">
+            <dt>fix</dt>
+            <dd>Root-caused it to WSL2's default memory allocation and missing reconnect handling; tuned memory limits and rebuilt the consumer with offset tracking and reconnect logic for stable end-to-end streaming.</dd>
+          </div>
+        </dl>
+        <a class="case-link" href="https://github.com/AbhishekGunagi/Real-Time-Sales-Analytics-Pipeline" target="_blank" rel="noopener">
+          view repository →
+        </a>
+      </article>
+
+      <!-- CASE 3 -->
+      <article class="case reveal">
+        <div class="case-head">
+          <span class="case-num">PROJECT-03</span>
+          <h3 class="case-title">Discover Dollar</h3>
+          <div class="case-tags">
+            <span class="tag tag-web">full stack</span>
+            <span class="tag">MEAN</span>
+          </div>
+          <div class="repo-stats" data-repo="AbhishekGunagi/Discover-Dollar-CRUD-Application">
+            <!-- <span class="stat-stars">⭐ —</span> -->
+            <span class="stat-updated">updated —</span>
+          </div>
+        </div>
+        <p class="case-summary">
+          A full-stack CRUD application built on MongoDB, Express, Angular and Node,
+          containerized for deployment.
+        </p>
+        <dl class="case-log">
+          <div class="log-row">
+            <dt>build</dt>
+            <dd>Engineered a full-stack CRUD application on the MEAN stack with 10+ REST API endpoints in a modular, scalable architecture.</dd>
+          </div>
+          <div class="log-row">
+            <dt>integrate</dt>
+            <dd>Integrated the Angular frontend with the Node.js backend, reducing API response handling errors by 25% during testing.</dd>
+          </div>
+          <div class="log-row">
+            <dt>issue</dt>
+            <dd>No Dockerfiles existed for either service, and the API rejected every request from the frontend.</dd>
+          </div>
+          <div class="log-row">
+            <dt>root cause</dt>
+            <dd>CORS middleware was disabled on the Express server, and the app had never been containerized.</dd>
+          </div>
+          <div class="log-row">
+            <dt>fix</dt>
+            <dd>Wrote Dockerfiles for the client and server and re-enabled scoped CORS, cutting environment setup time from ~30 minutes to under 5 — now two containers talking cleanly.</dd>
+          </div>
+        </dl>
+        <a class="case-link" href="https://github.com/AbhishekGunagi/Discover-Dollar-CRUD-Application" target="_blank" rel="noopener">
+          view repository →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="section research" id="research">
+    <div class="section-head reveal">
+      <span class="section-tag">03 / research</span>
+      <h2>Published work</h2>
+    </div>
+    <div class="paper-card reveal">
+      <div class="paper-meta">
+        <span class="tag tag-ml">peer-reviewed</span>
+        <span class="paper-source">SSRN</span>
+      </div>
+      <h3>Fire Detection &amp; Extinguishing using IoT and Machine Learning</h3>
+      <p>
+        An IoT and ML system combining Arduino sensors with KNN and TensorFlow-based
+        detection, plus OpenCV and YOLO for visual confirmation, to detect and respond
+        to fire automatically.
+      </p>
+      <a href="https://dx.doi.org/10.2139/ssrn.5862162" target="_blank" rel="noopener" class="case-link">
+        read the paper →
+      </a>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="section-head reveal">
+      <span class="section-tag">04 / skills</span>
+      <h2>What I work with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h4>Languages</h4>
+        <ul>
+          <li>Python</li>
+          <li>JavaScript / TypeScript</li>
+          <li>SQL</li>
+          <li>Java</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h4>AI / ML</h4>
+        <ul>
+          <li>scikit-learn</li>
+          <li>TensorFlow</li>
+          <li>OpenCV / YOLO</li>
+          <li>IBM Watson AI</li>
+          <li>Model Evaluation &amp; Tuning</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h4>Data Science &amp; Analytics</h4>
+        <ul>
+          <li>Pandas / NumPy</li>
+          <li>Power BI</li>
+          <li>Excel</li>
+          <li>Matplotlib / Seaborn</li>
+          <li>Statistical Analysis</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h4>Data Engineering</h4>
+        <ul>
+          <li>Kafka</li>
+          <li>Airflow</li>
+          <li>dbt</li>
+          <li>PostgreSQL</li>
+          <li>Streamlit</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h4>Software &amp; Web</h4>
+        <ul>
+          <li>MEAN Stack</li>
+          <li>REST APIs</li>
+          <li>Node.js / Express</li>
+          <li>Angular</li>
+          <li>Agile / Scrum</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h4>Tools &amp; Cloud</h4>
+        <ul>
+          <li>Docker</li>
+          <li>AWS</li>
+          <li>Git / GitHub</li>
+          <li>VS Code</li>
+          <li>PowerShell</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+<section class="section certs" id="certs">
+  <div class="section-head reveal">
+    <span class="section-tag">05 / certifications</span>
+    <h2>Certifications</h2>
+  </div>
+  <div class="certs-grid">
+
+    <!-- Card 1 -->
+    <div class="cert-card reveal">
+      <h4>AWS Cloud Practitioner</h4>
+      <p>Amazon Web Services</p>
+      <a href="assets/aws_certificate.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="cert-card reveal">
+      <h4>Salesforce Administrator</h4>
+      <p>Salesforce</p>
+      <a href="assets/salesforce_certificate.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="cert-card reveal">
+      <h4>Data Analytics Job Simulation</h4>
+      <p>Deloitte.</p>
+      <a href="assets/deloitte_certificate.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+        View Certificate
+      </a>
+    </div>
+  </div>
+</section>
+    
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="contact-card reveal">
+      <span class="section-tag">06 / contact</span>
+      <h2>Let's talk</h2>
+      <p>Open to entry-level roles in software engineering, data engineering and AI/ML. If something here is relevant, I'd like to hear from you.</p>
+      <div class="contact-links">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekgunagi04048@gmail.com" target="_blank" rel="noopener" class="btn btn-primary">Email me</a>
+        <a href="https://github.com/AbhishekGunagi" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        <a href="https://www.linkedin.com/in/abhishek-gunagi-395741249/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Built by Abhishek Gunagi. <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+
+<div class="cert-modal" id="certModal">
+  <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
+  <div class="cert-modal-box">
+    <button class="cert-modal-close" id="certModalClose" aria-label="Close">✕</button>
+    <iframe id="certModalFrame" src="" title="Certificate preview"></iframe>
+  </div>
+</div>
+</body>
+</html>
